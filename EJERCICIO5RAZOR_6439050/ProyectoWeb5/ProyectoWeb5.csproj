@@ -20,6 +20,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="EmpleadosContables\" />
+    <Folder Include="EmpleadoDeveloper\" />
     <Folder Include="Pages\Empleados\" />
   </ItemGroup>
 

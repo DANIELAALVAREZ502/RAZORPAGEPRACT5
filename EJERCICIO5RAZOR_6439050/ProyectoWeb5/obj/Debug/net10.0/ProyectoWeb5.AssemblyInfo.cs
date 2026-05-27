@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProyectoWeb5")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c9a6845cf7e4066fe6a6a7a32baa10a542e3d05")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProyectoWeb5")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProyectoWeb5")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

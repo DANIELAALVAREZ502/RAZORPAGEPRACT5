@@ -12,5 +12,7 @@ namespace ProyectoWeb5.Data
         }
 
         public DbSet<Empleado> Empleado { get; set; }
+        public DbSet<EmpleadosContables> EmpleadosContables { get; set; }
+        public DbSet<EmpleadoDeveloper> EmpleadoDeveloper {  get; set; }
     }
 }
