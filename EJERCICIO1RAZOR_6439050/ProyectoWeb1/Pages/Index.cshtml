@@ -1,0 +1,48 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a mi sitio web, @Model.visitante</h1>
+    <p>Fecha actual: @Model.Fecha</p>
+    
+    <div class="card">
+        <h3 class="card-header">visitantes:</h3>
+        <ul>
+            @foreach(var i in Model.visitantes)
+            {
+                <li>@i</li>                
+            }
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3 class="card-header">visitantes2:</h3>
+        <ul>
+            @foreach (var i in Model.visitantes2)
+            {
+                <li>@i</li>
+            }
+        </ul>
+    </div>
+   
+    <div class="card">
+
+        <h3 class="card-header">
+            Tiempo de creación de la página
+        </h3>
+
+        <p>
+            Fecha de creación:
+            @Model.FechaCreacion.ToShortDateString()
+        </p>
+
+        <p>
+            Han pasado:
+            @Model.DiasFuncionando días
+        </p>
+
+    </div>
+</div>

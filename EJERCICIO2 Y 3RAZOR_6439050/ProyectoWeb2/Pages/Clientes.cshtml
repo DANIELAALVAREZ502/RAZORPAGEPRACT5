@@ -1,0 +1,40 @@
+﻿@page
+@model ProyectoWeb2.Pages.ClientesModel
+
+@{
+    ViewData["Title"] = "Clientes";
+}
+
+<nav class="alert alert-light" aria-label="breadcrumb">
+    <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item">
+            <a href="#">Inicio</a>
+        </li>
+
+        <li class="breadcrumb-item active"
+            aria-current="page">
+            Clientes
+        </li>
+    </ol>
+</nav>
+
+<div class="alert alert-primary" role="alert">
+    <h1>Clientes</h1>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nombre del Cliente</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var cliente in Model.Clientes)
+        {
+            <tr>
+                <td>@cliente</td>
+            </tr>
+        }
+    </tbody>
+</table>

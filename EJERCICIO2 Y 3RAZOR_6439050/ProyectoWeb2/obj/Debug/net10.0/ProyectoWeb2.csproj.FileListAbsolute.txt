@@ -1,0 +1,196 @@
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\appsettings.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.staticwebassets.runtime.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.staticwebassets.endpoints.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.exe
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.deps.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.runtimeconfig.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.dll
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.pdb
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.AssemblyInfoInputs.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.AssemblyInfo.cs
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.csproj.CoreCompileInputs.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.RazorAssemblyInfo.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.RazorAssemblyInfo.cs
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\scopedcss\bundle\ProyectoWeb2.styles.css
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\scopedcss\projectbundle\ProyectoWeb2.bundle.scp.css
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\jcqx3lnzst-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\9qei9ix9i4-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\3yz2qqjltr-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\eivjqkvr9k-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ademz83oir-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\oppk24kzfd-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\m92oyzli78-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\dbaqdlau0a-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4cc69ueby7-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4838wc3vii-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\8ovr3p65ow-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\8amq5fdt4x-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\hyfkabxw1m-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\p2lp4wzkp7-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ttcxjc7370-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ang6sp0tnc-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\s1b61cz19g-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0isx947w6z-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4j3ffx5khn-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\nkz827ziju-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\em5rh0hrqw-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\fv4kakvbp6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\iwprfqnckm-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\c0fewd0xfg-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\utf2jhmetz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\kq0i6hbl8o-{0}-06098lyss8-06098lyss8.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\rm0fdtri27-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\g982xu8b6b-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ngw3vy00za-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\7q7b7n4d9z-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0pgmvc1rg4-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\24vt3mq3wn-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\talamo0c43-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0wjfz2838d-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\2vun0o5b8s-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\vnuj71juh0-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ft52gx8kv3-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\g329l66wk2-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\pxhm8z1iy8-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\t88m24je1r-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\n470l9l67h-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0o72fkozco-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\irzh7soifd-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\94ekq0u2ln-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\su93d5c86q-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\36sti830ap-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\yhspwh3oou-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4cbzntdypi-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\oau3nbpocy-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\m7tld8w6a0-{0}-356vix0kms-356vix0kms.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\cg314f11qa-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\j9g5b1elzk-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\gjghkkx2lj-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\tmzwcyanf1-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\791w4aaqms-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ulaxxw7cec-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\04glonm58a-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\gnzqy9omw6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4z817lq5rm-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\tidfehrr9s-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\pldb6799ln-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\96f962ryic-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\1v5u0xkj5u-{0}-6a2e2uttdb-6a2e2uttdb.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\t7izg49s1b-{0}-6a2e2uttdb-6a2e2uttdb.gz
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.dll
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\refint\ProyectoWeb2.dll
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.pdb
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.genruntimeconfig.cache
+C:\Users\aadan\OneDrive\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ref\ProyectoWeb2.dll
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\appsettings.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.staticwebassets.runtime.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.staticwebassets.endpoints.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.exe
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.deps.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.runtimeconfig.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.dll
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\bin\Debug\net10.0\ProyectoWeb2.pdb
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.AssemblyInfoInputs.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.AssemblyInfo.cs
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.csproj.CoreCompileInputs.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.RazorAssemblyInfo.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.RazorAssemblyInfo.cs
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\scopedcss\bundle\ProyectoWeb2.styles.css
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\scopedcss\projectbundle\ProyectoWeb2.bundle.scp.css
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\jcqx3lnzst-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\9qei9ix9i4-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\3yz2qqjltr-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\eivjqkvr9k-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ademz83oir-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\oppk24kzfd-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\m92oyzli78-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\dbaqdlau0a-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4cc69ueby7-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4838wc3vii-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\8ovr3p65ow-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\8amq5fdt4x-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\hyfkabxw1m-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\p2lp4wzkp7-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ttcxjc7370-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ang6sp0tnc-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\s1b61cz19g-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0isx947w6z-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4j3ffx5khn-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\nkz827ziju-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\em5rh0hrqw-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\fv4kakvbp6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\iwprfqnckm-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\c0fewd0xfg-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\utf2jhmetz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\kq0i6hbl8o-{0}-06098lyss8-06098lyss8.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\rm0fdtri27-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\g982xu8b6b-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ngw3vy00za-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\7q7b7n4d9z-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0pgmvc1rg4-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\24vt3mq3wn-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\talamo0c43-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0wjfz2838d-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\2vun0o5b8s-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\vnuj71juh0-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ft52gx8kv3-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\g329l66wk2-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\pxhm8z1iy8-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\t88m24je1r-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\n470l9l67h-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\0o72fkozco-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\irzh7soifd-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\94ekq0u2ln-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\su93d5c86q-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\36sti830ap-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\yhspwh3oou-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4cbzntdypi-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\oau3nbpocy-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\m7tld8w6a0-{0}-356vix0kms-356vix0kms.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\cg314f11qa-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\j9g5b1elzk-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\gjghkkx2lj-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\tmzwcyanf1-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\791w4aaqms-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\ulaxxw7cec-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\04glonm58a-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\gnzqy9omw6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\4z817lq5rm-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\tidfehrr9s-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\pldb6799ln-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\96f962ryic-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\1v5u0xkj5u-{0}-6a2e2uttdb-6a2e2uttdb.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\compressed\t7izg49s1b-{0}-6a2e2uttdb-6a2e2uttdb.gz
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.dll
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\refint\ProyectoWeb2.dll
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.pdb
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ProyectoWeb2.genruntimeconfig.cache
+C:\Users\MINEDUCYT\Desktop\EJERCICIOS RAZOR PAGE\EJERCICIO2 Y 3RAZOR_6439050\ProyectoWeb2\obj\Debug\net10.0\ref\ProyectoWeb2.dll

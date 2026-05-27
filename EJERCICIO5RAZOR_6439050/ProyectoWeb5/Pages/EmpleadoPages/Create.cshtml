@@ -1,0 +1,59 @@
+@page
+@model ProyectoWeb5.Pages.EmpleadoPages.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Empleado</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Empleado.Nombre" class="control-label"></label>
+                <input asp-for="Empleado.Nombre" class="form-control" />
+                <span asp-validation-for="Empleado.Nombre" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Empleado.Edad" class="control-label"></label>
+                <input asp-for="Empleado.Edad" class="form-control" />
+                <span asp-validation-for="Empleado.Edad" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Empleado.Email" class="control-label"></label>
+                <input asp-for="Empleado.Email" class="form-control" />
+                <span asp-validation-for="Empleado.Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Empleado.Direccion" class="control-label"></label>
+                <input asp-for="Empleado.Direccion" class="form-control" />
+                <span asp-validation-for="Empleado.Direccion" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Empleado.Telefono" class="control-label"></label>
+                <input asp-for="Empleado.Telefono" class="form-control" />
+                <span asp-validation-for="Empleado.Telefono" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Empleado.Departamento" class="control-label"></label>
+                <input asp-for="Empleado.Departamento" class="form-control" />
+                <span asp-validation-for="Empleado.Departamento" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

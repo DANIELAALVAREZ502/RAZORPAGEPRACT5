@@ -1,0 +1,23 @@
+﻿@page
+@model ProyectoWeb3.Pages.ClientesModel
+@{
+    ViewData["Title"] = "Clientes";
+}
+<div class="alert alert-primary">
+    <h1>Clientes</h1>
+</div>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var Cliente in Model.Clientes)
+        {
+            <tr>
+                <td>@Cliente</td>
+            </tr>
+        }
+    </tbody>
+</table>
